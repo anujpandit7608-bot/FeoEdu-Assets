@@ -3,23 +3,70 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Home - FeoEdu</title>
+    <title>Home - FeoEdu Assets</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
     <header>
-        <h1>FeoEdu Home</h1>
-        <a href="../index.html">← Back to Main Index</a>
+        <div class="header-container">
+            <h1>FeoEdu Dashboard</h1>
+            <nav>
+                <a href="../index.html">← Back to Dashboard</a>
+            </nav>
+        </div>
     </header>
 
     <main>
-        <h2>Featured Banners</h2>
         
-        <div class="banner-container">
-            <img src="../assets/banners/home/hero/main-hero.jpg" alt="Hero Banner" class="banner-img">
-            <img src="../assets/banners/home/popup/alert-popup.jpg" alt="Popup Banner" class="banner-img">
-        </div>
+        <section class="asset-section">
+            <h2>1. Hero Banners</h2>
+            <p class="section-desc">Main top-of-page promotional banners.</p>
+            <div class="banner-container">
+                <div class="banner-card">
+                    <img src="../assets/banners/home/hero/main-hero.webp" alt="Main Hero Banner" class="banner-img">
+                    <span class="badge">hero/main-hero.webp</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="asset-section">
+            <h2>2. Slider Banners</h2>
+            <p class="section-desc">Banners used inside carousel components.</p>
+            <div class="banner-container">
+                <div class="banner-card">
+                    <img src="../assets/banners/home/slider/slide-1.webp" alt="Slide 1" class="banner-img">
+                    <span class="badge">slider/slide-1.webp</span>
+                </div>
+                <div class="banner-card">
+                    <img src="../assets/banners/home/slider/slide-2.webp" alt="Slide 2" class="banner-img">
+                    <span class="badge">slider/slide-2.webp</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="asset-section">
+            <h2>3. Featured Banners</h2>
+            <p class="section-desc">Banners showcasing key courses or milestones.</p>
+            <div class="banner-container">
+                <div class="banner-card">
+                    <img src="../assets/banners/home/featured/course-feature.webp" alt="Featured Course" class="banner-img">
+                    <span class="badge">featured/course-feature.webp</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="asset-section">
+            <h2>4. Popup Banners</h2>
+            <p class="section-desc">Modal display alerts or urgent notices.</p>
+            <div class="banner-container">
+                <div class="banner-card">
+                    <img src="../assets/banners/home/popup/alert-popup.webp" alt="Alert Popup" class="banner-img">
+                    <span class="badge">popup/alert-popup.webp</span>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <script src="../js/script.js"></script>
